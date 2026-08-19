@@ -1,2 +1,2 @@
-# leetcode-168-excel-sheet-column-title
+# Excel-Sheet-Column-Title
  Python solution -- Excel Sheet Column Title
